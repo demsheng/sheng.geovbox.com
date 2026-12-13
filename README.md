@@ -4,6 +4,12 @@
 
 李长圣的个人主页
 
+## 运行网站
+
+```
+E:\bin\hugo_0.82.0_Windows-64bit\hugo.exe server
+```
+
 ## 测试中
 	使用 hugo v0.82.0 生成
 ## 许可协议

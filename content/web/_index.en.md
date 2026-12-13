@@ -1,6 +1,6 @@
 ---
-title: 网站建设
-weight: 5
+title: Building websites with Hugo
+weight: 6
 ---
 
 Hugo

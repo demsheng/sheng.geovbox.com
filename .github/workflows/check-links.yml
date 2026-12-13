@@ -8,7 +8,7 @@ on:
   # see https://crontab.guru/
   # min hour day month day(week)
   schedule:
-    - cron: '0 12 1 * *' * * 0'
+    - cron: '0 12 1 * *' 
 
 jobs:
   check_links:

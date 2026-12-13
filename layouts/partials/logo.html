@@ -1,4 +1,4 @@
-<a id="logo" href="{{ .Site.BaseURL }}">
+<a id="logo" href="{{ "/" | relLangURL }}">
 
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
 <svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="150px" height="150px" viewBox="0 0 150 150" enable-background="new 0 0 150 150" xml:space="preserve">  <image id="image0" width="150" height="150" x="0" y="0"
@@ -535,10 +535,18 @@ JEcvAAAAAElFTkSuQmCC" ></image>
 </a>
 
 <br>
+{{ if eq .Site.Language.Lang "en" }}
+Li Changsheng
+<br>
+Associate Professor, East China University of Technology
+<br>
+Email: sheng0619@163.com
+{{ else }}
 李长圣
 <br>
-东华理工大学 讲师
+东华理工大学 副教授
 <br>
 邮箱：sheng0619@163.com
+{{ end }}
 
 

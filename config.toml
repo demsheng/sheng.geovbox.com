@@ -17,7 +17,7 @@ defaultContentLanguageInSubdir= false
   disableBreadcrumb = false
   disableNextPrev = false
   # When using mulitlingual website, disable the switch language button.
-  disableLanguageSwitchingButton = true
+  disableLanguageSwitchingButton = false
   
 [outputs]
 home = [ "HTML", "RSS", "JSON"]
@@ -25,8 +25,10 @@ home = [ "HTML", "RSS", "JSON"]
 
 [Languages]
 [Languages.zh-cn]
+weight = 1
+languageName = "中文"
 [[Languages.zh-cn.menu.shortcuts]]
-name = "<i class='fas fa-fw fa-home'></i> VBOX官网"
+name = "<i class='fas fa-fw fa-home'></i> ZDEM官网"
 identifier = "vboxweb"
 url = "https://geovbox.com/"
 weight = 9
@@ -50,29 +52,30 @@ weight = 30
 
 
 [Languages.en]
-title = "Documentation for Hugo Learn Theme"
-weight = 1
+title = "Li Changsheng"
+weight = 2
 languageName = "English"
+description = "Li Changsheng's homepage"
 
 [[Languages.en.menu.shortcuts]]
-name = "<i class='fab fa-fw fa-github'></i> Github repo"
-identifier = "ds"
-url = "https://github.com/matcornic/hugo-theme-learn"
+name = "<i class='fas fa-fw fa-home'></i> ZDEM website"
+identifier = "vboxweb"
+url = "https://geovbox.com/"
+weight = 9
+
+[[Languages.en.menu.shortcuts]]
+name = "<i class='fas fa-fw fa-bookmark'></i> Hugo docs"
+identifier = "hugodoc"
+url = "https://gohugo.io/"
 weight = 10
 
 [[Languages.en.menu.shortcuts]]
-name = "<i class='fas fa-fw fa-camera'></i> Showcases"
-url = "showcase"
-weight = 11
-
-[[Languages.en.menu.shortcuts]]
-name = "<i class='fas fa-fw fa-bookmark'></i> Hugo Documentation"
-identifier = "hugodoc"
-url = "https://gohugo.io/"
+name = "<i class='fab fa-fw fa-github'></i> Site theme"
+identifier = "ds"
+url = "https://github.com/matcornic/hugo-theme-learn"
 weight = 20
 
 [[Languages.en.menu.shortcuts]]
 name = "<i class='fas fa-fw fa-bullhorn'></i> Credits"
-url = "/credits"
+url = "/en/credits"
 weight = 30
-

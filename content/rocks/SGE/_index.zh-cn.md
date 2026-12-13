@@ -179,7 +179,7 @@ pre: "<b></b>"
 	```
 	`48` 表示每个用户最多能用的CPU核数
 
-[以下参考自](`https://blog.csdn.net/sinat_19628145/article/details/88654277`)
+[以下参考自 https://blog.csdn.net/sinat_19628145/article/details/88654277](https://blog.csdn.net/sinat_19628145/article/details/88654277)
 
 + 查看主机情况 `qhost -q`
 	- `BIP`	正常

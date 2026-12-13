@@ -24,7 +24,7 @@ pre: "<b></b>"
     - 刚剥蚀完，准备挤压的模型，必须。all_0000036000_ini.dat
         ![alt all_0000036000_ini.dat](all_0000036000_ini.jpg "all_0000036000_ini.dat")
     - 沉积稳定，准备挤压前的模型。all_0000058000_ini.dat
-        ![alt all_0000058000_ini.dat](all_0000058000_ini.jpg "all_0000036000_ini.dat")
+        ![alt all_0000058000_ini.dat](all_0000058000_ini.jpg "all_0000058000_ini.dat")
     - 沉积过程不要，其它的可酌情选取。
     
 4. 计算应力和应变  

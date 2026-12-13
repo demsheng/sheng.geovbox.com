@@ -1,39 +1,38 @@
 ---
-title: "主页"
+title: "Home"
 ---
 
-# [VBOX开发者](https://geovbox.com)
+# [Developer of ZDEM, a Discrete Element Simulation Software](https://geovbox.com)
 
 {{% notice note %}}
-本网站主要记录李长圣的 **Rocks集群管理**、**网站建设** 及　**离散元软件开发**　的经验。
+This site records Li Changsheng's experience in **Rocks cluster administration**, **website building** and **discrete element software development**.
 {{% /notice %}}
 
-- [李长圣@个人简历](https://geovbox.com/about/lichangsheng/)
-- [李长圣@GitHub](https://github.com/demsheng)
-- [李长圣@ResearchGate](https://www.researchgate.net/profile/Li_Changsheng2)  
+- [Li Changsheng @ CV](https://geovbox.com/about/lichangsheng/)
+- [Li Changsheng @ GitHub](https://github.com/demsheng)
+- [Li Changsheng @ ResearchGate](https://www.researchgate.net/profile/Li_Changsheng2)
 
-#### 个人标签
+#### Tags
 
-高性能计算、网站建设、集群管理、软件开发、数值模拟、构造模拟、岩土、地质
+High-performance computing, website building, cluster administration, software development, numerical simulation, tectonic modeling, geotechnics, geology
 
-#### 研究兴趣
+#### Research interests
 
-- 2019-现在　
-    - 主要做三维离散元并行计算（CPU/GPU）、软件开发、岩土体及构造相关的数值模拟。  
-- 博士期间　
-    - 开发了用于构造变形研究的高性能二维离散元数值模拟软件VBOX，旨在将构造变形研究从定性推向定量。  
-- 硕士期间　
-    - 主要做土石混合体，图像处理MATLAB，网格划分（有限元、有限差分FLAC3D）等方面的工作
+- 2019 – present
+    - 3D parallel discrete element computing (CPU/GPU), software development, and numerical simulation of rock/soil mechanics and tectonics.
+- PhD
+    - Developed VBOX, a high-performance 2D discrete element software for studying tectonic deformation, aiming to move tectonic deformation research from qualitative to quantitative.
+- Master's
+    - Soil-rock mixtures, image processing with MATLAB, and mesh generation (finite element, finite difference FLAC3D).
 
-#### 使用的语言
+#### Programming languages
 
-C、C++、Matlab、Python、Fortran、Shell
+C, C++, Matlab, Python, Fortran, Shell
 
-#### 使用的库
+#### Libraries
 
-OpenMP、CUDA、GUI、QT、VTK、GTK+、GTKmm、OpenGL
+OpenMP, CUDA, GUI, Qt, VTK, GTK+, GTKmm, OpenGL
 
-#### 使用的软件
+#### Software
 
-[VBOX](https://geovbox.com)、GMT、PFC2D、FLAC3D、ANSYS
-
+[ZDEM, VBOX](https://geovbox.com), GMT, PFC2D, FLAC3D, ANSYS

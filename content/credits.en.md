@@ -1,13 +1,11 @@
 ---
-title: 致谢
+title: Credits
 disableToc: true
 ---
 
-## 致谢
+## Credits
 
-
-
-And a special thanks to [@vjeantet](https://github.com/vjeantet) for his work on [docdock](https://github.com/vjeantet/hugo-theme-docdock), a fork of hugo-theme-learn. v2.0.0 of this theme is inspired by his work.
+Thanks to [@matcornic](https://github.com/matcornic) for [hugo-theme-learn](https://github.com/matcornic/hugo-theme-learn), the theme of this site, and a special thanks to [@vjeantet](https://github.com/vjeantet) for his work on [docdock](https://github.com/vjeantet/hugo-theme-docdock), a fork of hugo-theme-learn. v2.0.0 of this theme is inspired by his work.
 
 ## Packages and libraries
 * [mermaid](https://knsv.github.io/mermaid) - generation of diagram and flowchart from text in a similar manner as markdown
@@ -19,8 +17,7 @@ And a special thanks to [@vjeantet](https://github.com/vjeantet) for his work on
 * [highlight.js](https://highlightjs.org) - Javascript syntax highlighter
 * [modernizr](https://modernizr.com) - A JavaScript toolkit that allows web developers to use new CSS3 and HTML5 features while maintaining a fine level of control over browsers that don't support
 
-## 工具
+## Tools
 
-* [Netlify](https://www.netlify.com) - Continuous deployement and hosting of this documentation
+* [GitHub Pages](https://pages.github.com/) - hosting of this site
 * [Hugo](https://gohugo.io/)
-

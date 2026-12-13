@@ -4,7 +4,7 @@ weight: 12
 pre: "<b></b>"
 ---
 
-[参考](`https://blog.csdn.net/attend_/article/details/79025172`)
+[参考 https://blog.csdn.net/attend_/article/details/79025172](https://blog.csdn.net/attend_/article/details/79025172)
 
 + `ifconfig` 查看IP地址
 

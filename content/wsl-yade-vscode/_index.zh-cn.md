@@ -7,6 +7,8 @@ pre: "<b></b>"
 
 在 Windows 11 上用 WSL2 安装 Ubuntu 20.04，并通过官方软件源安装 YADE，最后用 VS Code 远程开发。
 
+![在 WSLg 中运行 YADE 图形界面，VS Code 远程连接 WSL](win11-yade.png)
+
 
 `wsl` 开头的命令在 **PowerShell** 中执行；`apt`、`ssh-keygen` 等命令在 **Ubuntu 终端**中执行。
 

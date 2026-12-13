@@ -7,6 +7,8 @@ pre: "<b></b>"
 
 Install Ubuntu 20.04 with WSL2 on Windows 11, install YADE from the official repositories, and develop remotely with VS Code.
 
+![YADE GUI running in WSLg, with VS Code connected to WSL](win11-yade.png)
+
 Commands starting with `wsl` run in **PowerShell**; `apt`, `ssh-keygen` and similar commands run in the **Ubuntu terminal**.
 
 ## 1. Install WSL2 and Ubuntu 20.04
